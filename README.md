@@ -27,6 +27,9 @@ This repository is a personal practice space by me to learn and apply classic an
 - Modify inputs or add variations to see how the pattern behaves
 - Compare patterns solving similar problems to understand trade-offs
 
+## Online Resources I used -
+- https://www.youtube.com/watch?v=YMAwgRwjEOQ
+
 ## Contributing
 This is a learning repository. Suggestions for clearer examples or additional patterns are welcome via issues or pull requests.
 
